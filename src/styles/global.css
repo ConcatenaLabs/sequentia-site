@@ -96,6 +96,48 @@ p {
   border-radius: 0.5rem;
 }
 
+.announce-bar {
+  background: rgba(255, 198, 41, 0.1);
+  border-bottom: 1px solid rgba(255, 198, 41, 0.35);
+  color: var(--text);
+  font-size: 0.88rem;
+  line-height: 1.45;
+}
+
+.announce-inner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem 0.9rem;
+  padding-top: 0.6rem;
+  padding-bottom: 0.6rem;
+  text-align: center;
+}
+
+.announce-pill {
+  display: inline-block;
+  padding: 0.15rem 0.55rem;
+  border-radius: 99px;
+  background: var(--gold-bright);
+  color: var(--ink);
+  font-size: 0.72rem;
+  font-weight: 800;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.announce-cta {
+  color: var(--gold-bright);
+  font-weight: 700;
+  white-space: nowrap;
+  text-decoration: none;
+}
+
+.announce-cta:hover {
+  text-decoration: underline;
+}
+
 /* ---------- buttons, kickers ---------- */
 .btn {
   display: inline-flex;

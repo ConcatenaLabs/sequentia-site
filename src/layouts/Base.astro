@@ -33,6 +33,18 @@ const canonical = /\/404(\.html)?\/?$/.test(Astro.url.pathname) ? null : new URL
   </head>
   <body>
     <a class="skip" href="#main">Skip to content</a>
+    <div class="announce-bar" role="region" aria-label="Testnet upgrade announcement">
+      <div class="wrap announce-inner">
+        <span class="announce-pill">Testnet upgrade</span>
+        <span>
+          <strong>Sequentia Core 25.3.0</strong> activates on the public testnet at block <strong>265,500</strong>
+          (est. Dec 22, ~23:45 UTC): explicit block finality, on-chain stake authorization, and native BTC payment proofs.
+        </span>
+        <a class="announce-cta" href="https://sequentiatestnet.com/download/core/" target="_blank" rel="noopener">
+          Download v25.3.0 <span aria-hidden="true">&#8594;</span>
+        </a>
+      </div>
+    </div>
     <Header />
     <main id="main">
       <slot />
